@@ -6,5 +6,5 @@
 
 # 2/11/2019
 (Due to scheduling conflicts, this was the next available meetup date.) <br>
-*Modified project proposal per Dr. Yu's suggestion <br>
+*Modified project proposal--changed from iOS to Android, due to 3/4 team members having Windows laptops <br>
 *Downloaded Android Studio <br>
