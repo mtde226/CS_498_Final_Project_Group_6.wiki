@@ -8,4 +8,4 @@
 (Due to scheduling conflicts, this was the next available meetup date.) <br>
 *Modified project proposal--changed from iOS to Android, due to 3/4 team members<br> having Windows laptops <br>
 *Downloaded and set up Android Studio <br>
-*Researched Android app templates <br>
+*Researched Android app templates and tutorials <br>
