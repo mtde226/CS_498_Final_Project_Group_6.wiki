@@ -6,5 +6,5 @@
 
 # 2/11/2019
 (Due to scheduling conflicts, this was the next available meetup date.) <br>
-*Modified project proposal per Dr. Yu's suggestion
-*Downloaded Android Studio
+*Modified project proposal per Dr. Yu's suggestion <br>
+*Downloaded Android Studio <br>
