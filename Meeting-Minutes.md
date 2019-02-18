@@ -5,7 +5,14 @@
 *Posted project proposal to GitHub wiki <br>
 
 # 2/11/2019
-(Due to scheduling conflicts, this was the next available meetup date.) <br>
 *Modified project proposal--changed from iOS to Android, due to 3/4 team members<br> having Windows laptops <br>
 *Downloaded and set up Android Studio <br>
 *Researched Android app templates and tutorials <br>
+
+# 2/18/2019
+*Modified project proposal--after reviewing Android App creation tutorials, we <br>
+determined that it would not be feasible for our team to actually create a <br>
+functioning app. We decided instead to create a Web-based homework application. <br>
+*Discussed user story ideas
+*Assigned tasks--Jessica and Kye will work on first stages of web interface, while <br>
+Mitchell and Tyler will work on the back end code functionalities <br>
