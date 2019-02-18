@@ -1,4 +1,4 @@
-For our project, we decided to make an ~~iOS~~ Android Homework app with the following features:<br>
+For our project, we decided to make a~~n~~ ~~iOS~~ ~~Android~~ Web-based Homework app with the following features:<br>
 *Enter assignments for different classes<br>
 *Self-proposed deadlines<br>
 *Absolute assignment deadlines<br>
