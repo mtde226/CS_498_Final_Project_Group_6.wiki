@@ -1,7 +1,7 @@
 1:
 Title: Display To-Do List
-Priority: 1
-Unit (Story Points): 3
+Priority: 2
+Unit (Story Points): 1
 
 The application displays a running to do list of assignments.
 
@@ -11,8 +11,8 @@ Task C: Give user option to add assignments
 
 2:
 Title: Cross-Off To-Do List
-Priority:
-Unit (Story Points):
+Priority: 4
+Unit (Story Points): 4
 
 The user can cross off, or delete, an assignment from their to do this.
 
@@ -22,8 +22,8 @@ Task C: remove the assignment from the to do list
 
 3:
 Title: Add to To-Do List
-Priority:
-Unit (Story Points):
+Priority: 3
+Unit (Story Points): 4
 
 The application allows the user to enter a new assignment to their to-do list.
 
@@ -33,9 +33,9 @@ Task C: Add the assignment to the list.
 Task D: Display the updated to-do list.
 
 4:
-Title: Enter A Grade
-Priority:
-Unit (Story Points):
+Title: Enter an individual Grade outside of full calculator
+Priority: 11
+Unit (Story Points): 5
 
 Task A: Get a grade and type of assignment from the user
 Task B: store the grade
@@ -43,8 +43,8 @@ Task C: update average score
 
 5:
 Title: Grade Calculator
-Priority:
-Unit (Story Points):
+Priority: 5
+Unit (Story Points): 3
 
 The application calculates the user's grade in a class using weighted inputs of assignments, tests, and quizzes.
 
@@ -52,16 +52,28 @@ Task A:
 
 6:
 Title: Home page
-Priority:
-Unit (Story Points):
+Priority: 1
+Unit (Story Points): 1
 
 The application presents a home page with the to do list and the option to start the grade calculator.
 
 7: 
 Title: Reminders
-Priority
-Unit (Story Points)
+Priority: 12
+Unit (Story Points): 13
 
-Send reminders as push notifications to users about upcoming assignments.
+Send reminders as pop ups to users about upcoming assignments.
+
+8: 
+Title: Entering a weight for an assignment category.
+Priority: 6
+Unit (Story Points): 2
+
+9:
+Title: Enter a test grade along with its weight.
+Priority: 7
+Unit (Story Points): 2
+
+
 
 
