@@ -57,3 +57,11 @@ Unit (Story Points):
 
 The application presents a home page with the to do list and the option to start the grade calculator.
 
+7: 
+Title: Reminders
+Priority
+Unit (Story Points)
+
+Send reminders as push notifications to users about upcoming assignments.
+
+
