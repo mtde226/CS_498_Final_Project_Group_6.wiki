@@ -34,7 +34,7 @@ Task D: Display the updated to-do list.
 
 4:
 Title: Enter an individual Grade outside of full calculator
-Priority: 11
+Priority: 10
 Unit (Story Points): 5
 
 Task A: Get a grade and type of assignment from the user
@@ -59,10 +59,10 @@ The application presents a home page with the to do list and the option to start
 
 7: 
 Title: Reminders
-Priority: 12
+Priority: 11
 Unit (Story Points): 13
 
-Send reminders as pop ups to users about upcoming assignments.
+Send reminders as pop ups to users about upcoming assignments. Requires a login.
 
 8: 
 Title: Entering a weight for an assignment category.
@@ -74,6 +74,10 @@ Title: Enter a test grade along with its weight.
 Priority: 7
 Unit (Story Points): 2
 
+10:
+Title: Calendar view for Tasks.
+Priority: 12
+Unit (Story Points): 15
 
 
 
