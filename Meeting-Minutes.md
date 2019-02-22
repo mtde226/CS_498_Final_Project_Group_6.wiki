@@ -13,6 +13,6 @@
 *Modified project proposal--after reviewing Android App creation tutorials, we <br>
 determined that it would not be feasible for our team to actually create a <br>
 functioning app. We decided instead to create a Web-based homework application. <br>
-*Discussed user story ideas
+*Discussed user story ideas <br>
 *Assigned tasks--Jessica and Kye will work on first stages of web interface, while <br>
 Mitchell and Tyler will work on the back end code functionalities <br>
