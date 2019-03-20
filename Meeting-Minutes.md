@@ -16,3 +16,10 @@ functioning app. We decided instead to create a Web-based homework application. 
 *Discussed user story ideas <br>
 *Assigned tasks--Jessica and Kye will work on first stages of web interface, while <br>
 Mitchell and Tyler will work on the back end code functionalities <br>
+
+# 2/25/2019
+
+# 3/4/2019
+
+# 3/11/2019
+~ Spring Break -- No meeting ~
