@@ -18,8 +18,20 @@ functioning app. We decided instead to create a Web-based homework application. 
 Mitchell and Tyler will work on the back end code functionalities <br>
 
 # 2/25/2019
+*Checked in on progress to see how things were coming along for each pair<br>
+*Discussed data storage alternatives--JSON? SQL?<br>
+*Reviewed basic site functionality <br>
+*Reviewed functions of backend code <br>
 
 # 3/4/2019
+*Checked in on progress <br>
+*Discussed methods of linking backend Java code to web interface <br>
 
 # 3/11/2019
 ~ Spring Break -- No meeting ~
+
+# 3/21/2019
+*Prepared for tomorrow's presentation: <br>
+~Reviewed Iteration 2 guidelines to ensure adherence to specifications <br>
+~Updated GitHub <br>
+~Linked Jenkins to GitHub and ensured build success <br>
