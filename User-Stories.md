@@ -4,7 +4,7 @@ Task A: Display stored assignment entries
 Task B: If there are no entries, display "Nothing to do"
 Task C: Give user option to add assignments
 
-Iteration 2:
+#Iteration 2:
 2: 
 Title: Cross-Off To-Do List
 Priority: 4
@@ -53,7 +53,7 @@ Unit (Story Points): 1
 
 The application presents a home page.
 
-Iteration 3:
+#Iteration 3:
 7: 
 Title: Reminders
 Priority: 11
