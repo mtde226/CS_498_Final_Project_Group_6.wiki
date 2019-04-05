@@ -35,3 +35,8 @@ Mitchell and Tyler will work on the back end code functionalities <br>
 ~Reviewed Iteration 2 guidelines to ensure adherence to specifications <br>
 ~Updated GitHub <br>
 ~Linked Jenkins to GitHub and ensured build success <br>
+
+# 4/5/2019
+*Working on cloning and pushing to GitHub <br>
+*Working on getting our front end and back end code linked <br>
+*Preparing for Wednesdays Iteration 3 demo <br>
