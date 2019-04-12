@@ -40,3 +40,8 @@ Mitchell and Tyler will work on the back end code functionalities <br>
 *Working on cloning and pushing to GitHub <br>
 *Working on getting our front end and back end code linked <br>
 *Preparing for Wednesdays Iteration 3 demo <br>
+
+# 4/12/2019
+*Clean up formatting for displays <br>
+*Work on click on assignment disappear feature <br>
+*Organized PowerPoint slides for final project presentation <br>
