@@ -45,3 +45,4 @@ Mitchell and Tyler will work on the back end code functionalities <br>
 *Clean up formatting for displays <br>
 *Work on click on assignment disappear feature <br>
 *Organized PowerPoint slides for final project presentation <br>
+*Set meeting date for next Monday 4/15/19 <br>
