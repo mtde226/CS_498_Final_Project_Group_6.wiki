@@ -1,4 +1,4 @@
-# Iteration 1:
+# Iteration 1
 1:
 Title: Organize goals and setup beginning features for our grade book application
 Priority: 1
