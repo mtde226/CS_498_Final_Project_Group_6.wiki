@@ -1,15 +1,11 @@
-# Iteration 1
-1:
-Title: Organize goals and setup beginning features for our grade book application
-Priority: 1
-Unit (Story Points): 1
+Organize goals and setup beginning features for our grade book application
 
 The application displays a running to do list of assignments.
 
 Task A: Display stored assignment entries
 Task B: If there are no entries, display "Nothing to do"
 Task C: Give user option to add assignments
---------------------------------------------------------------
+
 # Iteration 2:
 2: 
 Title: Cross-Off To-Do List
@@ -62,7 +58,7 @@ Unit (Story Points): 1
 The application presents a home page.
 
 Task A: Style and format a well presented home page
-----------------------------------------------------------
+
 # Iteration 3:
 7: 
 Title: Reminders
