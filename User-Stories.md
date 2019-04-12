@@ -1,4 +1,4 @@
-# **Iteration 1**:
+# Iteration 1:
 1:
 Title: Organize goals and setup beginning features for our grade book application
 Priority: 1
@@ -10,7 +10,7 @@ Task A: Display stored assignment entries
 Task B: If there are no entries, display "Nothing to do"
 Task C: Give user option to add assignments
 --------------------------------------------------------------
-# **Iteration 2**:
+# Iteration 2:
 2: 
 Title: Cross-Off To-Do List
 Priority: 4
