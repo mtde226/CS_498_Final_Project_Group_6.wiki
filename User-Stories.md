@@ -1,3 +1,5 @@
+# Iteration 1:
+#1:
 Organize goals and setup beginning features for our grade book application
 
 The application displays a running to do list of assignments.
