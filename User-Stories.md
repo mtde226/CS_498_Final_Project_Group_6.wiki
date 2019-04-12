@@ -1,10 +1,16 @@
+# **Iteration 1**:
+1:
+Title: Organize goals and setup beginning features for our grade book application
+Priority: 1
+Unit (Story Points): 1
+
 The application displays a running to do list of assignments.
 
 Task A: Display stored assignment entries
 Task B: If there are no entries, display "Nothing to do"
 Task C: Give user option to add assignments
-
-# Iteration 2:
+--------------------------------------------------------------
+# **Iteration 2**:
 2: 
 Title: Cross-Off To-Do List
 Priority: 4
@@ -16,8 +22,8 @@ Task A: get the selected assignment to cross off from the user
 Task B: update the grade on the assignment?
 Task C: remove the assignment from the to do list
 
-3: I
-Title: Add to To-Do List
+3: 
+Title: Add to To-Do List <---- (Implemented as view tasks)
 Priority: 3
 Unit (Story Points): 4
 
@@ -44,8 +50,10 @@ Unit (Story Points): 3
 
 The application calculates the user's grade in a class using weighted inputs of assignments, tests, and quizzes.
 
-Task A:
-
+Task A: Get all grades for each assignment
+Task B: Get weights for each category 
+Task C: Calculate users final grade average and assignment averages based on scores/total possible pts
+ 
 6: 
 Title: Home page
 Priority: 1
@@ -53,6 +61,8 @@ Unit (Story Points): 1
 
 The application presents a home page.
 
+Task A: Style and format a well presented home page
+----------------------------------------------------------
 # Iteration 3:
 7: 
 Title: Reminders
