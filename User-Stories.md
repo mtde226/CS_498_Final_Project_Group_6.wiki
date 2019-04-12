@@ -4,9 +4,9 @@ Organize goals and setup beginning features for our grade book application
 
 The application displays a running to do list of assignments.
 
-Task A: Display stored assignment entries
-Task B: If there are no entries, display "Nothing to do"
-Task C: Give user option to add assignments
+Task A: Display stored assignment entries <br>
+Task B: If there are no entries, display "Nothing to do" <br>
+Task C: Give user option to add assignments 
 
 # Iteration 2:
 2: 
@@ -16,9 +16,9 @@ Unit (Story Points): 4
 
 The user can cross off, or delete, an assignment from their to do this.
 
-Task A: get the selected assignment to cross off from the user
-Task B: update the grade on the assignment?
-Task C: remove the assignment from the to do list
+Task A: get the selected assignment to cross off from the user <br>
+Task B: update the grade on the assignment? <br>
+Task C: remove the assignment from the to do list <br>
 
 3: 
 Title: Add to To-Do List <---- (Implemented as view tasks)
@@ -27,19 +27,19 @@ Unit (Story Points): 4
 
 The application allows the user to enter a new assignment to their to-do list.
 
-Task A: Display a button to "add new assignment"
-Task B: Get the name of the assignment from the user, and the due date.
-Task C: Add the assignment to the list.
-Task D: Display the updated to-do list.
+Task A: Display a button to "add new assignment" <br>
+Task B: Get the name of the assignment from the user, and the due date. <br>
+Task C: Add the assignment to the list. <br>
+Task D: Display the updated to-do list. <br>
 
 4: 
 Title: Enter an individual Grade outside of full calculator
 Priority: 10
 Unit (Story Points): 5
 
-Task A: Get a grade and type of assignment from the user
-Task B: store the grade
-Task C: update average score
+Task A: Get a grade and type of assignment from the user <br>
+Task B: store the grade <br>
+Task C: update average score <br>
 
 5: 
 Title: Grade Calculator
