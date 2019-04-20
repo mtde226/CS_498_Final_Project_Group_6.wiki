@@ -84,9 +84,30 @@ Title: Calendar view for Tasks. <br>
 Priority: 12 <br>
 Unit (Story Points): 15
 
-1:
+# Future:
+11:
 Title: Display To-Do List <br>
 Priority: 2 <br>
 Unit (Story Points): 1
+
+12: Title: Cross-Off To-Do List 
+Priority: 4 
+Unit (Story Points): 4 
+
+The user can cross off, or delete, an assignment from their to do this.
+
+Task A: get the selected assignment to cross off from the user 
+Task B: update the grade on the assignment? 
+Task C: remove the assignment from the to do list 
+
+13: Title: Add to To-Do List <---- (Implemented as view tasks) Priority: 3 
+Unit (Story Points): 4 
+
+The application allows the user to enter a new assignment to their to-do list.
+
+Task A: Display a button to "add new assignment" 
+Task B: Get the name of the assignment from the user, and the due date. 
+Task C: Add the assignment to the list. 
+Task D: Display the updated to-do list.
 
 
